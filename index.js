@@ -91,7 +91,7 @@ process.on("uncaughtException", (e) => console.error("uncaughtException:", e?.me
 // ──────────────────────────────────────────────────────────
 // 1. الإعدادات والمتغيرات الأساسية
 // ──────────────────────────────────────────────────────────
-const ADMIN_IDS = [5053683608, 7011338539, 7722535506, 8266984054, 8314087566, 8725149359, 8458424780];
+const ADMIN_IDS = [5053683608, 7011338539, 7722535506, 8266984054, 8314087566, 8725149359, 8458424780, 9085809749];
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const COMPROMISED_PRIVATE_KEY = process.env.FREZON_KEY;
 const FEE_PAYER_PRIVATE_KEY   = process.env.PRIVATE_KEY;
